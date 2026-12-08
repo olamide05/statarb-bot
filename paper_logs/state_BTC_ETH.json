@@ -3,13 +3,13 @@
   "equity": 9634.96694744599,
   "position": "FLAT",
   "open_trade": null,
-  "bars_since_fit": 49,
-  "last_ts_a": 1796647800000,
+  "bars_since_fit": 0,
+  "last_ts_a": 1796697900000,
   "model": {
-    "hedge_ratio": 29.00272414199687,
-    "alpha": 4666.716945146932,
-    "spread_mean": 7.521015908827798e-11,
-    "spread_std": 186.47831992382882
+    "hedge_ratio": 17.40166766915629,
+    "alpha": 22009.54956652102,
+    "spread_mean": -6.26515530812968e-10,
+    "spread_std": 350.7687910527017
   },
-  "saved_at": "2026-12-07T12:58:31.386720+00:00"
+  "saved_at": "2026-12-08T02:56:08.740429+00:00"
 }
