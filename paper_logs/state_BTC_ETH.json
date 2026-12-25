@@ -1,15 +1,22 @@
 {
   "version": 1,
-  "equity": 9500.930824307357,
-  "position": "FLAT",
-  "open_trade": null,
-  "bars_since_fit": 65,
-  "last_ts_a": 1798164600000,
-  "model": {
-    "hedge_ratio": 36.437877362739755,
-    "alpha": -8432.217667452252,
-    "spread_mean": 1.4627706453514597e-10,
-    "spread_std": 416.52451117791395
+  "equity": 9499.50568468371,
+  "position": "LONG_SPREAD",
+  "open_trade": {
+    "direction": "long_spread",
+    "entry_price_a": 49470.3,
+    "entry_price_b": 1569.2,
+    "shares_a": 0.00890863011403735,
+    "shares_b": -0.32461157156530324,
+    "entry_cost": 1.4251396236461038
   },
-  "saved_at": "2026-12-25T02:18:13.631089+00:00"
+  "bars_since_fit": 6,
+  "last_ts_a": 1798190100000,
+  "model": {
+    "hedge_ratio": 28.071977307151684,
+    "alpha": 5133.211706793343,
+    "spread_mean": 9.612853722905533e-11,
+    "spread_std": 438.1434765932648
+  },
+  "saved_at": "2026-12-25T09:24:48.633111+00:00"
 }
