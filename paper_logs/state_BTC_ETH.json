@@ -3,13 +3,13 @@
   "equity": 9495.110854593282,
   "position": "FLAT",
   "open_trade": null,
-  "bars_since_fit": 6,
-  "last_ts_a": 1798298100000,
+  "bars_since_fit": 57,
+  "last_ts_a": 1798313400000,
   "model": {
     "hedge_ratio": 31.506779849732595,
     "alpha": -205.24467927976366,
     "spread_mean": -2.6729038735437725e-11,
     "spread_std": 96.05976968730837
   },
-  "saved_at": "2026-12-26T15:21:55.291644+00:00"
+  "saved_at": "2026-12-26T19:38:20.354819+00:00"
 }
